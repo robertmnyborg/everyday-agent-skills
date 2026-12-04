@@ -10,7 +10,7 @@ The user reads many messages written in someone else's shorthand (a salesperson'
 ## Procedure
 
 1. Read the full thread with your Slack tool (for example `slack_read_thread`), not only the linked message. Read the 10 messages before it in the channel or DM if the thread starts mid-topic. If the user pasted the message and you have no Slack tool, work from the paste and say so.
-2. Open every link, file, PR, or doc in the message that the meaning depends on. Read at most 3.
+2. Open every link, file, PR, or doc in the message that the meaning depends on. Read at most 3. If you cannot open one, say which one and what it would have told you.
 3. If the message names a project the user works on, find its folder or repo and read its README or notes file.
 4. Write the answer in the shape below. Do not add other sections.
 5. Check the answer against the gate below before you send it.
@@ -20,7 +20,7 @@ The user reads many messages written in someone else's shorthand (a salesperson'
 - **What they're asking you:** one line. Say "nothing, FYI only" when that is the case.
 - **What the message says, in plain words:** 2-4 sentences. Use no code identifiers, acronyms, or internal names that the user did not use. Define a term you must keep in the same sentence.
 - **One concrete example:** one real entity (a customer, a lead, a page) that shows what the message means.
-- **Your call:** the decision or reply it needs, with a recommendation.
+- **Your call:** the decision or reply it needs, with a recommendation. If the sender may be wrong, say so and say why.
 - **Draft reply:** ready to paste. If it asks someone for something, open with their name and the action, then the deadline. Use only facts and dates the user gave.
 
 ## Gate
