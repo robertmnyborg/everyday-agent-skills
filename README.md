@@ -59,7 +59,7 @@ Run `bash tests/opencli-readonly-guard.test.sh` to check the hook.
 
 **Failure it prevents:** a link to a new repo or product answered with a README summary instead of a decision.
 
-**How:** reads the README, license, last release, and requirements; searches your existing skills, hooks, and MCP servers for overlap; checks what leaves the machine. The answer opens with yes, no, or "only if one condition", and nothing gets installed until you say so.
+**How:** reads the README, license, last release, and requirements; searches your existing skills, hooks, and MCP servers for overlap; checks what leaves the machine. For a skill, plugin, hook, or MCP server, it reads every file the add-on would install and flags prompt injection, credential reads, install-time downloads, and hooks that approve permissions for you. The answer opens with yes, no, or "only if one condition", and nothing gets installed until you say so.
 
 **It's working if:** the first word of the answer is yes, no, or "only if", the answer names any overlap with what you already run, and nothing is installed before you say so.
 
